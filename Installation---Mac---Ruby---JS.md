@@ -15,4 +15,5 @@ http://help.exercism.io/getting-started-with-javascript.html
 http://help.exercism.io/getting-started-with-ruby.html
 
 # All
-- Atom.io
+- Download and install Atom.io
+- Make a GitHub account
