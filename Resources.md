@@ -41,5 +41,12 @@ Learn. Practice. Fail. Repeat.
 - [Project Euler](https://projecteuler.net/archives)
 - [Coderbyte](http://coderbyte.com/CodingArea/Challenges/)
 
+### Documentation
+
+Read. Re-read. Re-read. Re-read.
+
+- [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+- [Ruby](http://ruby-doc.org/core-2.2.2/doc/syntax/methods_rdoc.html)
+
 ### Need help?
 - [Stack Overflow](http://stackoverflow.com/)
