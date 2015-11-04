@@ -34,6 +34,10 @@ You will need a text editor with which to write your code. Below are a few popul
 * [Atom](https://atom.io/)
 * [Sublime Text](http://www.sublimetext.com/2)
 
+Installing Exercism:
+* Windows: https://github.com/fullstackla/pairing-meetup/wiki/Install-Windows-JS
+* Mac: https://github.com/fullstackla/pairing-meetup/wiki/Installation---Mac---Ruby---JS
+
 ----
 
 ### Miscellany
