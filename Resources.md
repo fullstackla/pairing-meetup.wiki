@@ -1,5 +1,3 @@
-# Resources
-
 You will find links to many different tutorials and courses below; if one does not feel like a good fit for you, try another. In any case, do your best to stick through it to the very end.
 
 ### General Tips & Advice
