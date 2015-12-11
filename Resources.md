@@ -46,5 +46,9 @@ Read. Re-read. Re-read. Re-read.
 - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
 - [Ruby](http://ruby-doc.org/core-2.2.2/doc/syntax/methods_rdoc.html)
 
+### Using Git/GitHub
+
+- A brief introduction to [Getting Started with Git and GitHub](https://github.com/maptime/getting-started-with-git-and-github)
+
 ### Need help?
 - [Stack Overflow](http://stackoverflow.com/)
