@@ -1,4 +1,4 @@
-## Welcome to Eastside Pair Programming Night!
+## Preparing for your first Pair Programming Night
 
 Hello, and welcome to Pair Programming Night! We're excited you could join us.
 
