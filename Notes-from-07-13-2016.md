@@ -18,6 +18,7 @@
 3. Have them deploy it up to gh-pages branch.
 4. Teach the different ways to edit code: On GitHub.com, on Atom + make a commit + push the commit. 
 5. Teach: Git branching, and making a Pull Request. 
+6. Extremely Meta OSS: Have them write/update documentation notes on their process. 
 
 ### Good First PR for second-timers: Git/HTML/CSS/JavaScript edition
 1. Have them fork-and-go a MaptimeLA template
@@ -25,6 +26,7 @@
 3. Teach them how to read a JavaScript method. 
 4. Teach them how to run a Python server.
 5. Teach them how to debug JavaScript errors in the Chrome console.
+6. Extremely Meta OSS: Have them write/update documentation notes on their process. 
 
 - Once people have done a project with Git/HTML/CSS and JavaScript, then they can move onto more complex OSS projects. Make badges/stickers for people who have come up to this level.
 
