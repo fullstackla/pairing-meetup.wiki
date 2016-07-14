@@ -22,3 +22,4 @@
 2. Practice AJAX requests: Dig deeper into Chrome Console and the Networks tab. Use debugger;
 3. Learn about HTTP request response cycle
 4. Practice server-side console: binding.pry
+5. ...Maybe talk about testing and TDD. 
