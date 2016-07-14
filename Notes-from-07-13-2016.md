@@ -12,14 +12,14 @@
 
 ## Project Notes
 
-- Good First PR for first-timers: Git/HTML/CSS edition
+### Good First PR for first-timers: Git/HTML/CSS edition
 1. Have them fork-and-go one template from here: http://jlord.us/forkngo/
 2. Teach context-switching among: iTerm (Git), Atom (code), Chrome (browser + teach Console for CSS/HTML).
 3. Have them deploy it up to gh-pages branch.
 4. Teach the different ways to edit code: On GitHub.com, on Atom + make a commit + push the commit. 
 5. Teach: Git branching, and making a Pull Request. 
 
-- Good First PR for second-timers: Git/HTML/CSS/JavaScript edition
+### Good First PR for second-timers: Git/HTML/CSS/JavaScript edition
 1. Have them fork-and-go a MaptimeLA template
 2. Practice skills from previous project, add on JavaScript layer with Leaflet.js
 3. Teach them how to read a JavaScript method. 
