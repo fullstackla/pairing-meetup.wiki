@@ -9,3 +9,6 @@
 
 ## Bash Alises
 - `alias killDS="find . -type f -name '*.DS_Store' -ls -delete"`
+
+## Misc
+- [ES6 for Humans](https://github.com/metagrover/ES6-for-humans)
