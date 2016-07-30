@@ -1,53 +1,36 @@
-## Preparing for your first Pair Programming Night
+# Step One
+### Good First Project for first-timers: Git/HTML/CSS edition
+1. Have them fork-and-go one template from here: http://jlord.us/forkngo/
+2. Teach context-switching among: iTerm (Git), Atom (code), Chrome (browser + teach Console for CSS/HTML).
+3. Have them deploy it up to gh-pages branch.
+4. Teach the different ways to edit code: On GitHub.com, on Atom + make a commit + push the commit. 
+5. Teach: Git branching, and making a Pull Request. 
+6. Extremely Meta OSS: Have them write/update documentation notes on their process. 
 
-Hello, and welcome to Pair Programming Night! We're excited you could join us.
+**Tools introduced and learned:** iTerm (Git), Atom, Chrome (browser), Chrome (DevTools)
+**Concepts learned: **Git branches, deploying with git, GitHub.com, forking, cloning, pull requests, commits, folders, directories, HTML/CSS, inspecting element
 
-This guide is intended to bring neophytes up to speed so that they may hit the ground running come meetup night.
+# Step Two
+### Good Second Project: Git/HTML/CSS/JavaScript edition
+1. Have them fork-and-go a MaptimeLA template
+2. Practice skills from previous project, add on JavaScript layer with Leaflet.js
+3. Teach them how to read a JavaScript method. 
+4. Teach them how to run a Python server.
+5. Teach them how to debug JavaScript errors in the Chrome console.
+6. Extremely Meta OSS: Have them write/update documentation notes on their process. 
 
-----
+**Tools introduced and learned/Concepts introduced: **iTerm (Python server), running a server locally, Chrome (checking localhost:1234), port numbers, using external libraries (Leaflet.js), Chrome (DevTools for checking errors)
+**Habits learned: **Reading and writing documentation and notes for yourself. Resisting yakshaving.
 
-### Some Info
+# Step Three
+### Good Third Project: Git/HTML/CSS/JavaScript + Database
+1. Replace the JSON data with a Sheetsee.js backend data on Google Spreadsheets
 
-##### What is Pair Programming?
+# Step Four
+1. Fork and clone Hoodie map chat app
+2. Practice AJAX requests: Dig deeper into Chrome Console and the Networks tab. Use debugger;
+3. Learn about HTTP request response cycle
+4. Practice server-side console: binding.pry
 
-Two programmers sit side-by-side in front of one computer. One person takes the role of the driver (the person doing the typing) while the other assumes the role of the navigator (the person focusing more on directing the flow of the work). Both, however, are actively engaged in the programming process, and the pair will switch roles at a given interval of time (usually a few minutes) or at a convenient/natural stopping point.
-
-For more information, you may find a helpful infographic [here](http://www.londonacademyofit.co.uk/learning-blog/learning/psychology-of-pair-programming-infographic/) (kudos to Machiko for finding this nifty page) and the Wikipedia entry for pair programming [here](https://en.wikipedia.org/wiki/Pair_programming).
-
-##### What is TDD?
-
-In a nutshell, [Test-Driven Development (TDD)](http://agiledata.org/essays/tdd.html) is an iterative approach to software development whereby:
-
-1) The test code is written first
-2) Just enough production code is written to make the test pass
-3) The production code is then [refactored](https://en.wikipedia.org/wiki/Code_refactoring) as necessary
-4) Repeat steps 1-3, ad infinitum
-
-----
-
-### Setup
-
-##### Text Editor
-
-You will need a text editor with which to write your code. Below are a few popular options:
-
-* [Atom](https://atom.io/)
-* [Sublime Text](http://www.sublimetext.com/2)
-
-Installing Exercism:
-* Windows: https://github.com/fullstackla/pairing-meetup/wiki/Install-Windows-JS
-* Mac: https://github.com/fullstackla/pairing-meetup/wiki/Installation---Mac---Ruby---JS
-
-----
-
-### Miscellany
-
-##### The Command Line
-
-Familiarizing yourself with the shell of your OS platform would be prudent. Check out Zed Shaw's straightforward [crash course](http://cli.learncodethehardway.org/book/) to get yourself started.
-
-##### Ruby
-
-If you would like to work with the Ruby programming language, you may find [this step-by-step installation guide](http://guides.railsgirls.com/install/) helpful.
-
-Fin.
+# Step Five
+5. ...Maybe talk about testing and TDD. 
