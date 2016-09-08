@@ -1,4 +1,4 @@
-These projects can be really tiny but still are real contributions.
+These projects can be really tiny but are real contributions.
 
 - [AUR (ArchLinux User Repository) packages](https://aur.archlinux.org/packages/)
 - [bash auto completion scripts](https://github.com/scop/bash-completion)
